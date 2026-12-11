@@ -1,0 +1,7 @@
+:HL["/aurelia-concepts-v1/_next/static/chunks/1rexeop0cnp3c.css","style"]
+:HL["/aurelia-concepts-v1/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/aurelia-concepts-v1/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"design","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"services","h":96,"c":"$Q2"}]]
+0:{"b":"xd8xhYHwLiGSz3Akkiiza","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

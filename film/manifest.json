@@ -1,0 +1,84 @@
+{
+  "chapters": [
+    {
+      "id": "ext-1",
+      "start": 0,
+      "seconds": 5.17
+    },
+    {
+      "id": "ext-2",
+      "start": 78,
+      "seconds": 5.0
+    },
+    {
+      "id": "move-ext-liv",
+      "start": 153,
+      "seconds": 5.21
+    },
+    {
+      "id": "liv-1",
+      "start": 231,
+      "seconds": 5.17
+    },
+    {
+      "id": "liv-2",
+      "start": 308,
+      "seconds": 4.83
+    },
+    {
+      "id": "move-liv-kit",
+      "start": 381,
+      "seconds": 4.25
+    },
+    {
+      "id": "kit-1",
+      "start": 444,
+      "seconds": 5.0
+    },
+    {
+      "id": "kit-2",
+      "start": 519,
+      "seconds": 5.0
+    },
+    {
+      "id": "move-kit-bed",
+      "start": 594,
+      "seconds": 4.25
+    },
+    {
+      "id": "bed-1",
+      "start": 658,
+      "seconds": 5.0
+    },
+    {
+      "id": "bed-2",
+      "start": 733,
+      "seconds": 5.04
+    },
+    {
+      "id": "move-bed-bath",
+      "start": 809,
+      "seconds": 4.25
+    },
+    {
+      "id": "bath-1",
+      "start": 872,
+      "seconds": 5.0
+    },
+    {
+      "id": "bath-2",
+      "start": 947,
+      "seconds": 4.96
+    }
+  ],
+  "desktop": {
+    "frames": 1022,
+    "fps": 15,
+    "width": 1440
+  },
+  "mobile": {
+    "frames": 681,
+    "fps": 10,
+    "width": 720
+  }
+}
